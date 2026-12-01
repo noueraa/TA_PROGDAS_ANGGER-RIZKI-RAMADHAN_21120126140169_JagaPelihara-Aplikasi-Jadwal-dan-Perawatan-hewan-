@@ -1,7 +1,6 @@
 # JagaPelihara — Jadwal Makan, Kebersihan & Antrean Perawatan Hewan Peliharaan
 
-Program Tugas Akhir Praktikum Pemrograman Dasar (Progdas 2026) berbasis **Python + Tkinter GUI** dalam 1 file ringkas (`main.py`) agar mudah dipahami asisten praktikum saat asistensi dan responsi.
-
+Program Tugas Akhir Praktikum Pemrograman Dasar (Progdas 2026) berbasis **Python + Tkinter GUI** dalam 1 file ringkas (`main.py`) 
 ![Tampilan JagaPelihara](screenshot.png)
 
 ---
@@ -90,19 +89,8 @@ Contoh: kucing muda 1,6 kg → 1,6 × 35 × 1,0 = **56,0 gram**.
    ```bash
    python main.py
    ```
-3. Tidak ada pustaka tambahan yang perlu dipasang: seluruh modul yang dipakai (`tkinter`, `csv`, `datetime`, `random`, `abc`) sudah bawaan Python.
 
 Tampilan paling optimal di Windows (font *Segoe UI*). Di sistem lain, program otomatis memilih font yang tersedia.
-
----
-
-## Struktur Repositori
-```
-JagaPelihara/
-├── main.py          # seluruh kode program (Modul 1–8)
-├── README.md        # dokumentasi ini
-└── screenshot.png   # tangkapan layar tampilan program
-```
 
 ---
 
@@ -120,6 +108,5 @@ JagaPelihara/
 ---
 
 ## Pembuat
-- **Nama:** [Nama Lengkap]
-- **NIM:** [NIM]
-- **Kelas / Kelompok:** [Kelas atau Kelompok Praktikum]
+- **Nama:** Angger Rizki Ramadhan
+- **NIM:** [21120126140169
